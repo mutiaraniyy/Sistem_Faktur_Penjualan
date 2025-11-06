@@ -1,0 +1,303 @@
+/* LOGIN PAGE */
+.login-page {
+  background: #34495e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  width: 100%;
+  background: #34495e;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.login-container button:hover {
+  background: #34495e;
+}
+
+.error {
+  background: #e74c3c;
+  color: white;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-inner a {
+  color: #ecf0f1;
+  text-decoration: none;
+}
+
+.header-inner a:hover {
+  text-decoration: underline;
+}
+
+.sidebar ul li b {
+  display: block;
+  padding: 10px 16px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  margin-top: 10px;
+}
+
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 15px 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.user-info {
+  font-size: 14px;
+}
+
+.user-info a {
+  color: #ecf0f1;
+  text-decoration: none;
+  margin-left: 8px;
+}
+
+.user-info a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   LAYOUT CONTAINER
+=========================== */
+.container {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 60px);
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+.sidebar {
+  width: 230px;
+  background-color: #34495e;
+  color: white;
+  padding: 20px 0;
+  overflow-y: auto;
+}
+
+.sidebar nav ul {
+  list-style: none;
+}
+
+.sidebar nav ul li {
+  padding: 10px 20px;
+}
+
+.sidebar nav ul li b {
+  color: #bdc3c7;
+  font-size: 13px;
+  display: block;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+.sidebar nav ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.sidebar nav ul li a:hover {
+  background-color: #2c3e50;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+.content {
+  flex: 1;
+  padding: 25px 30px;
+  background-color: white;
+  overflow-y: auto;
+  border-left: 1px solid #ddd;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+  }
+
+  .content {
+    border-left: none;
+  }
+}
+
+/* === FOOTER === */
+.footer {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+  margin-top: 20px;
+  border-top: 3px solid #1abc9c;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer p {
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+/* ===== style.css ===== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2{
+  text-align: left;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+h3{
+  text-align: left;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #007bff;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.btn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.btn:hover {
+  background-color: #0056b3;
+}
